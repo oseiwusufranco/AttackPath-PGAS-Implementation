@@ -441,7 +441,7 @@ XGBoost is used when import and fitting succeed. When unavailable, the notebook 
 
 When using this implementaion repository cite:
 
-Osei-Wusu F, Appiah O, Mensah PK, Nimbe P, Donkoh EK. Uncertainty-aware Bayesian attack trajectory inference in industrial Internet of Things networks. SIMULATION. 2026;0(0). doi:10.1177/00375497261508426
+Osei-Wusu F, Appiah O, Mensah PK, Nimbe P, Donkoh EK. Uncertainty-aware Bayesian attack trajectory inference in industrial Internet of Things networks. SIMULATION. 2026;0(0).  https://doi.org/10.1177/00375497261508426
   
 
 Related uncertainty-aware graph-Bayesian IDS work from the same research programme:
